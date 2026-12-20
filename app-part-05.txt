@@ -1,0 +1,2 @@
+t&&room&&room.round){let r=room.round,n=Date.now();if(r.stage==='countdown'&&n>=r.startAt){r.stage='drawing';publish()}if(r.stage==='drawing'&&n>=r.endAt){r.stage='gallery';publish()}}if(ready)render()},300);
+})();
